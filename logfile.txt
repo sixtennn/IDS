@@ -1,0 +1,23 @@
+{'C:\\Test\\hej.txt': 'd41d8cd98f00b204e9800998ecf8427e'} :
+{'C:\\Test\\hej2.txt': 'd41d8cd98f00b204e9800998ecf8427e'} :
+{'C:\\Test\\hej3.txt': '1844827cf0e134a3fedf74c4822990c2'} :
+{'C:\\Test\\LALALAALLA.txt': 'd41d8cd98f00b204e9800998ecf8427e'} :
+{'C:\\Test\\lol.txt': 'd41d8cd98f00b204e9800998ecf8427e'} :
+{'C:\\Test\\newtextfile.txt': 'd41d8cd98f00b204e9800998ecf8427e'} :
+{'C:\\Test\\pictures\\pic1.png': 'fdd18a8f89c29113601504a5313331a9'} :
+{'C:\\Test\\pictures\\pic2.png': '60d4324e9ad06c7129d6579029ea2ac6'} :
+{'C:\\Test\\Program\\secret program\\hej.txt': 'd41d8cd98f00b204e9800998ecf8427e'} :
+{'C:\\Test\\Program\\secret program\\hemlis.txt': 'd41d8cd98f00b204e9800998ecf8427e'} :
+{'C:\\Test\\Sk�rmbild 2026-10-09 171707.png': 'fdd18a8f89c29113601504a5313331a9'} :
+{'C:\\Test\\Sk�rmbild 2026-10-09 172249.png': 'c7bd008b767d56e73f79975119ab204f'} :
+{'C:\\Test\\Sk�rmbild 2026-10-09 172304.png': '6e30b48d21406a743402631823d1f799'} :
+{'C:\\Test\\Sk�rmbild 2026-10-09 213324.png': '8cd6fdd18f13f4120738496a0e477163'} :
+{'C:\\Test\\Sk�rmbild 2026-10-09 224452.png': '28da8dbd0d8458c4669bd576945a8058'} :
+{'C:\\Test\\Sk�rmbild 2026-10-11 132821.png': '49b1a45867d98dfea10aae15466fe772'} :
+{'C:\\Test\\Sk�rmbild 2026-10-12 150659.png': 'a56cf5e99bda52c09c335c0c298d0da4'} :
+{'C:\\Test\\Sk�rmbild 2026-10-16 214845.png': '2811a11ada46ae150787affcbfe322f8'} :
+{'C:\\Test\\Sk�rmbild 2026-10-17 135114.png': '60d4324e9ad06c7129d6579029ea2ac6'} :
+{'C:\\Test\\text\\hejaaa.txt': 'd41d8cd98f00b204e9800998ecf8427e'} :
+{'C:\\Test\\text\\more_text\\folder2\\folder3\\folder4\\secret.txt': '7a60297165f3569daf6b0f80a311150d'} :
+{'C:\\Test\\text\\more_text\\lalalaalalal.txt': 'd41d8cd98f00b204e9800998ecf8427e'} :
+{'C:\\Test\\text\\numbers.txt': 'f712a1a5e9c3f9c821da7c04577da8d2'} :

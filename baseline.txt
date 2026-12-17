@@ -1,0 +1,11 @@
+{'C:\\Users\\sixte\\python\\2\\analyze_nums.py': '99f5eb28ee8d6b35f07886c97e658331'} :
+{'C:\\Users\\sixte\\python\\2\\grade_analyzer.py': 'c13abe163b40e99d7027f3e58ed30fee'} :
+{'C:\\Users\\sixte\\python\\2\\haii.txt': 'd41d8cd98f00b204e9800998ecf8427e'} :
+{'C:\\Users\\sixte\\python\\2\\insertion_sort.py': 'a6c1330dc823404b9acbfe8cf8c3b2b5'} :
+{'C:\\Users\\sixte\\python\\2\\lists.py': '8de94d28f19aea3ba7e1d61b18ef7c89'} :
+{'C:\\Users\\sixte\\python\\2\\list_methods.py': '25b44a7d6fff935547f9506f8878ca81'} :
+{'C:\\Users\\sixte\\python\\2\\matrices.py': 'eb4a18666be00e75b44d3b6b43498011'} :
+{'C:\\Users\\sixte\\python\\2\\numbers-1.txt': '5cf2c417ef6f43a62d79447a4d7dbbcd'} :
+{'C:\\Users\\sixte\\python\\2\\number_report.txt': 'ef72fb05132c7dfc22b3abdae6817111'} :
+{'C:\\Users\\sixte\\python\\2\\test.txt': 'd41d8cd98f00b204e9800998ecf8427e'} :
+{'C:\\Users\\sixte\\python\\2\\unique_nationalities.py': '2c676161fb060ce7385c10871c483cab'} :
